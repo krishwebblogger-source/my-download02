@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Download Ready</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+
+<h1>✅ Thanks for Completing!</h1>
+<p>Your download is ready 👇</p>
+
+<a href="https://drive.google.com/file/d/1GwvVvMMpzuTm9hxPcuBfwseWHK-NC1oJ/view?usp=sharing" style="padding:15px 25px; background:blue; color:white; text-decoration:none;">
+Download Now
+</a>
+
+</body>
+</html>
